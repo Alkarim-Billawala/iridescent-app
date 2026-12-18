@@ -3,6 +3,14 @@
   <channel>
     <title>Iridescent for Mac</title>
     <item>
+      <title>Iridescent 0.1.0 (2358)</title>
+      <pubDate>Fri, 18 Dec 2026 09:57:28 +0000</pubDate>
+      <sparkle:version>2358</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Alkarim-Billawala/iridescent-app/releases/download/v0.1.0-2358/Iridescent-0.1.0-2358.dmg" type="application/octet-stream" sparkle:edSignature="78mkYm+HRQvukaHG+g2gfE4PZd7qnDkOPF+OtzfVnKNLySO0/ZP/inTvN4ze0FF67v+Hz3fqhnsvR81dkHaNDg==" length="23308648" />
+    </item>
+    <item>
       <title>Iridescent 0.1.0 (2054)</title>
       <pubDate>Mon, 30 Nov 2026 02:03:56 +0000</pubDate>
       <sparkle:version>2054</sparkle:version>
